@@ -6,6 +6,8 @@
 .terraform/
 .terraform.lock.hcl
 
+infra/terraform/ssh-keys/
+
 # OS generated files
 .DS_Store
 Thumbs.db
